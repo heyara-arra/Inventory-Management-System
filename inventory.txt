@@ -1,0 +1,20 @@
+Eden Cheese|1|20.0|2026-12-30
+milo|70|13.0|2027-09-18
+Kopiko Blanca|100|10.0|2027-01-02
+Nescafe Creamy White|110|10.0|2026-12-21
+Nescafe Creamy Latte|100|10.0|2026-12-12
+Birch Tree 33g|100|10.0|2027-02-01
+Bear Brand Swak|100|10.0|2027-03-23
+Crispy Fry original 1kg|90|20.0|2026-12-25
+Silver Swan Soy Sauca 100ml|70|8.0|2026-12-29
+Pancit Canton (chilimansi)|100|18.0|2027-06-21
+Pancit Canton (original)|100|18.0|2027-06-21
+Pancit Canton(sweet&Spicy)|100|18.0|2027-06-21
+Wow Ulam Afritada|50|25.0|2027-04-29
+Wow Ulam Adobo|50|25.0|2027-04-29
+Wow Ulam Mechado|50|25.0|2027-04-29
+Young's Town Sardines|50|28.0|2028-01-07
+Lucky 7 sardines|90|25.0|2027-01-02
+Luck 7 Cornbeef|78|25.0|2027-01-02
+Asin|1|5.0|
+rebisco|10|10.0|2027-03-12
